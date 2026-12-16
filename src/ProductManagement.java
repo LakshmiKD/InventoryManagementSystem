@@ -59,6 +59,10 @@ public class ProductManagement {
         System.out.print("Enter Product ID: ");
         int id = sc.nextInt();
         sc.nextLine();
+      if (id <= 0) {
+        System.out.println("Product ID must be positive!");
+        return;
+        }
 
         Product p = findProduct(id);
 
