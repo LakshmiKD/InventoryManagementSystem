@@ -20,6 +20,10 @@ public class StockManagement {
         if (p != null) {
             System.out.print("Enter Purchase Quantity: ");
             int qty = sc.nextInt();
+          if (qty <= 0) {
+        System.out.println("Purchase quantity must be greater than         zero!");
+    return;
+       }
 
             if (qty > 0) {
                 p.quantity += qty;
